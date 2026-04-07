@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="16dp"
+ >
+
+    <androidx.appcompat.widget.AppCompatSeekBar
+        android:id="@+id/seekbar_id"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="15dp"
+        android:layout_marginRight="15dp"
+        android:max="100"
+        tools:progress="30"
+        android:backgroundTint="@color/purple"
+        android:progressBackgroundTint="@color/purple"
+        android:thumbTint="@color/sky_blue"/>
+<!--        android:thumb="@drawable/coustom_seekbar"-->
+
+
+    <TextView
+        android:id="@+id/seekbar_progress_id"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="20sp"
+        tools:text="progress"
+        android:layout_marginTop="10dp"
+        android:layout_centerHorizontal="true"/>
+
+</RelativeLayout>

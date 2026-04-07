@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list  xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item android:id="@+id/progress_track_id">
+        <shape android:shape="rectangle">
+            <size android:height="2dp"
+             />
+            <solid android:color="@android:color/darker_gray"/>
+        </shape>
+    </item>
+
+</layer-list>
